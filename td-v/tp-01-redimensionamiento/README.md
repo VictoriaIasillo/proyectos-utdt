@@ -1,21 +1,31 @@
 # Redimensionamiento de imágenes
 
-TD V · Diseño de Algoritmos · TP 1 · Trabajo en equipo
+Diseño de Algoritmos · TP 1 · Trabajo en equipo
 
-Al reducir el ancho de una imagen, recortar un borde puede eliminar una parte importante de la escena. El desafío fue localizar un recorrido vertical de baja energía y retirar los píxeles que menos alteraran el contenido.
+## Contexto y objetivo
 
-## Comparación de estrategias
+Al reducir el ancho de una imagen, un recorte fijo puede eliminar una parte importante de la escena. El objetivo fue preservar los detalles relevantes.
 
-El equipo implementó *seam carving* por fuerza bruta, búsqueda con poda y programación dinámica en C++. También implementó los últimos dos métodos en Python. Comparó las mediciones con el costo teórico y revisó las imágenes resultantes.
+## Solución desarrollada
 
-## Resultado y límite
+El equipo implementó un método que retira recorridos verticales de píxeles de baja energía. Comparó tres formas de buscar esos recorridos en imágenes de distinto tamaño.
 
-El informe recomienda programación dinámica porque reutiliza soluciones parciales y escala mejor. Los métodos exponenciales no terminaron todas las instancias. Las salidas gráficas permiten revisar el efecto del recorte, aunque la evaluación visual fue cualitativa. El código y las imágenes de salida documentan las dos partes del experimento.
+## Metodologías y tecnologías
 
-## Evidencia de la entrega
+**C++ y Python.** Redimensionamiento sensible al contenido (*seam carving*), fuerza bruta, búsqueda con poda y programación dinámica.
+
+**Competencias aplicadas** · Análisis de algoritmos, rendimiento y procesamiento de imágenes.
+
+## Resultados y aprendizajes
+
+La programación dinámica reutilizó soluciones parciales y permitió abordar tamaños que las búsquedas exponenciales no completaron. La recomendación combinó tiempos de ejecución con una revisión visual cualitativa de las imágenes.
+
+## Materiales y documentación
+
+Tiempos medidos al variar el tamaño de las imágenes.
 
 ![Comparación de tiempos de ejecución de los algoritmos de redimensionamiento](materiales/tiempos.png)
 
 ---
 
-[Índice académico](../../README.md)
+[Índice académico](../../README.md) · [Perfil de Victoria](https://github.com/VictoriaIasillo)

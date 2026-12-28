@@ -2,20 +2,30 @@
 
 Inferencia Estadística · TP 2 · Trabajo en equipo
 
-¿Cómo se relacionan los valores teóricos de una distribución con lo que se observa al simular muestras?
+## Contexto y objetivo
 
-## Método y comprobación
+¿Cuánto pueden variar las conclusiones de un análisis cuando cambia el tamaño de la muestra?
 
-El equipo calculó esperanza y varianza, construyó histogramas y comparó resultados al cambiar la cantidad de repeticiones. En el ejemplo uniforme continuo de 0 a 18, el punto medio es `(0 + 18) / 2 = 9` y la varianza es `(18 − 0)² / 12 = 27`.
+## Solución desarrollada
 
-## Evidencia y límites
+El equipo simuló muestras con distintas cantidades de repeticiones y comparó la distribución observada con sus valores teóricos.
 
-Las presentaciones de la defensa documentan los cálculos y las simulaciones. Los valores 9 y 27 son referencias teóricas para interpretar las muestras. Una simulación finita puede diferir de ambos.
+## Metodologías y tecnologías
 
-## Evidencia de la entrega
+**Simulación estadística e histogramas.** Cálculo de esperanza y varianza y comparación gráfica de muestras.
+
+**Competencias aplicadas** · Razonamiento probabilístico, interpretación de variabilidad y comunicación de datos.
+
+## Resultados y aprendizajes
+
+Para una distribución uniforme entre 0 y 18, la media teórica es **9** y la varianza es **27**. Esas referencias permiten distinguir la variación esperable de una muestra de un problema en la simulación.
+
+## Materiales y documentación
+
+Histogramas de la presentación para distintos tamaños de muestra.
 
 ![Histogramas de las simulaciones de la presentación](materiales/histogramas.png)
 
 ---
 
-[Índice académico](../../README.md)
+[Índice académico](../../README.md) · [Perfil de Victoria](https://github.com/VictoriaIasillo)

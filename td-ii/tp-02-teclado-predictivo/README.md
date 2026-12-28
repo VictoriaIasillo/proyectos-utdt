@@ -1,21 +1,31 @@
 # Teclado predictivo
 
-TD II · Sistemas de Computación · TP 2 · Trabajo en equipo
+Sistemas de Computación · TP 2 · Trabajo en equipo
 
-El objetivo era sugerir palabras a partir de las primeras letras introducidas en un teclado y mantener actualizado el diccionario.
+## Contexto y objetivo
 
-## Implementación
+¿Cómo sugerir palabras desde las primeras letras y mantener actualizado el diccionario del teclado?
 
-El equipo trabajó en C sobre un proyecto base con Makefile. Las estructuras enlazadas y los recorridos recursivos permiten gestionar palabras, buscar por prefijo y liberar memoria. La consigna proponía empezar con diccionarios pequeños y ampliar las pruebas a uno de 100 palabras.
+## Solución desarrollada
 
-## Evidencia y límites
+El equipo desarrolló operaciones para incorporar, eliminar y consultar palabras. La función de predicción busca coincidencias entre el prefijo escrito y las entradas del diccionario.
 
-La entrega contiene `utils.c`, `main.c`, un diccionario y una reflexión sobre la revisión de sugerencias de IA. El código documenta altas, bajas, consultas, predicción y liberación de memoria. No se verificó de forma independiente la ejecución de todas las pruebas. El alcance es la búsqueda por prefijo, sin aprendizaje del comportamiento del usuario.
+## Metodologías y tecnologías
 
-## Evidencia de la entrega
+**C y Make.** Estructuras enlazadas, recorridos recursivos y administración de memoria.
+
+**Competencias aplicadas** · Programación, diseño de búsquedas y revisión de sugerencias de IA.
+
+## Resultados y aprendizajes
+
+La implementación permite actualizar el vocabulario que alimenta las sugerencias. La entrega documenta también cómo revisar el código propuesto por IA y comprobar que se ajuste a las estructuras del programa.
+
+## Materiales y documentación
+
+Extracto de la reflexión del equipo sobre la revisión de código generado con IA.
 
 ![Reflexión sobre la revisión de sugerencias de IA en el desarrollo del teclado](materiales/reflexion.png)
 
 ---
 
-[Índice académico](../../README.md)
+[Índice académico](../../README.md) · [Perfil de Victoria](https://github.com/VictoriaIasillo)

@@ -1,40 +1,35 @@
 # Servidor local de archivos
 
-TD IV · Redes de Computadoras · TP único · Trabajo en equipo
+Redes de Computadoras · TP único · Trabajo en equipo
 
-¿Cómo pasar un archivo de una computadora a un teléfono dentro de la misma red, sin configurar un servicio externo? El equipo convirtió la computadora en un servidor local con acceso mediante QR desde el navegador.
+## Contexto y objetivo
 
-## Flujo y decisiones
+Transferir un archivo entre una computadora y un teléfono conectados a la misma red debería requerir pocos pasos. ¿En qué casos comprimirlo también ahorra tiempo?
 
-1. Al iniciar el servidor se genera una clave temporal de seis caracteres. El QR permite llegar a la página de acceso.
-2. Tras ingresar la clave, el usuario puede cargar o descargar archivos. El servidor limita los errores a tres por dirección IP durante esa sesión.
-3. Al agotarse los intentos, esa dirección queda bloqueada hasta reiniciar el servidor. Al reiniciar se genera otra clave.
+## Solución desarrollada
 
-La implementación usa **Python, sockets TCP, HTTP y gzip**. El equipo observó el tráfico con Wireshark y comparó tamaños y tiempos de transferencia con y sin compresión.
+El equipo convirtió la computadora en un servidor local. Un código QR abre la página de acceso en el teléfono y una clave temporal habilita la carga y descarga. El servidor bloquea la dirección después de tres intentos fallidos y genera una clave nueva al reiniciarse.
 
-## Cuándo conviene comprimir
+## Metodologías y tecnologías
 
-| TXT pequeño | Tamaño transferido | Tiempo registrado |
-| :--- | ---: | ---: |
-| Sin compresión | 8.044 bytes | 0,0897 s |
-| Con gzip | 346 bytes | 0,0455 s |
+**Python, sockets TCP, HTTP, gzip y Wireshark.** Observación del tráfico y comparación del tamaño transferido y el tiempo de respuesta.
 
-En ese archivo, gzip redujo tanto el tamaño como el tiempo. El beneficio varió según el formato. El control de acceso limita intentos en una red local y no cifra el tráfico HTTP.
+**Competencias aplicadas** · Diseño de flujos de acceso, redes y evaluación de rendimiento.
 
-## Evidencia de la versión entregada
+## Resultados y aprendizajes
 
-Vistas reproducidas a partir de la interfaz de la versión B, con el campo de acceso vacío. Las mediciones proceden del informe del equipo.
+Para un archivo de texto pequeño, la compresión redujo el tiempo de **0,0897 a 0,0455 segundos**. Para un JPEG mediano, el tiempo aumentó aunque se enviaron menos bytes. El formato del archivo importa al decidir cuándo comprimir. El servicio está pensado para una red local de confianza y utiliza HTTP sin cifrado.
 
-![Pantalla de acceso con tres intentos disponibles](capturas/acceso.png)
+## Materiales y documentación
 
-![Aviso de bloqueo al agotar los intentos](capturas/bloqueo.png)
+[Comparación de tiempos y tamaños](evidencia.md)
 
-## El caso de un JPEG mediano
+Vistas de acceso y bloqueo de la versión entregada.
 
-En la prueba con un JPEG mediano, el tamaño pasó de 188.654 a 186.137 bytes y el tiempo medido aumentó de 0,0548 a 0,1180 segundos. Para ese archivo, la reducción del volumen transferido no compensó el tiempo de procesamiento.
-
-![Comparación de las transferencias de JPEG y PDF con y sin compresión en el informe](materiales/compresion.png)
+| Clave temporal | Límite de intentos |
+| :--- | :--- |
+| ![Acceso con clave temporal](capturas/acceso.png) | ![Bloqueo después de tres intentos](capturas/bloqueo.png) |
 
 ---
 
-[Índice académico](../../README.md)
+[Índice académico](../../README.md) · [Perfil de Victoria](https://github.com/VictoriaIasillo)

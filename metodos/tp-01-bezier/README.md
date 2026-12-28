@@ -2,20 +2,30 @@
 
 Métodos Computacionales · TP 1 · Trabajo en equipo
 
-El objetivo fue representar recorridos mediante puntos de control y entender cómo cambia una trayectoria al modificar su geometría.
+## Contexto y objetivo
 
-## Construcción
+¿Cómo modificar la forma de un recorrido y conectar sus tramos sin generar cambios bruscos de dirección?
 
-El equipo partió de la interpolación lineal entre dos puntos. Al repetir la interpolación sobre pares sucesivos construyó curvas de Bézier y estudió cómo conectar tramos y transformar el resultado. La implementación usó Python, NumPy, Matplotlib y gráficos SVG.
+## Solución desarrollada
 
-## Evidencia y continuidad
+El equipo construyó curvas de Bézier a partir de puntos de control y visualizó qué ocurría al moverlos y unir segmentos.
 
-El código de entrega, los gráficos y la presentación documentan cómo los puntos de control influyen en el recorrido. Esta etapa se concentró en representar trayectorias. El [segundo trabajo](../tp-02-trayectorias/README.md) agregó restricciones de distancia a obstáculos y optimización.
+## Metodologías y tecnologías
 
-## Evidencia de la entrega
+**Python, NumPy, Matplotlib y SVG.** Interpolación lineal sucesiva y análisis de continuidad.
+
+**Competencias aplicadas** · Modelado geométrico, visualización y experimentación numérica.
+
+## Resultados y aprendizajes
+
+Los gráficos permiten distinguir entre unir dos tramos en el mismo punto y lograr que además mantengan la dirección en la unión. Ese criterio se retomó en la [optimización de trayectorias](../tp-02-trayectorias/README.md).
+
+## Materiales y documentación
+
+Gráficos de la presentación sobre continuidad entre tramos.
 
 ![Análisis de continuidad de las curvas de Bézier](materiales/continuidad.png)
 
 ---
 
-[Índice académico](../../README.md)
+[Índice académico](../../README.md) · [Perfil de Victoria](https://github.com/VictoriaIasillo)

@@ -2,36 +2,34 @@
 
 Gestión de Proyectos Digitales · Trabajo integrador · Trabajo en equipo
 
-Una persona está subiendo un documento y no sabe cómo seguir. Si llama a un familiar, tiene que explicarle qué trámite empezó, en qué pantalla está y qué salió mal. **¿Cómo pedir ayuda sin perder el paso en el que se trabó?**
+## Contexto y objetivo
+
+Cuando una persona mayor se traba al cargar un documento, pedir ayuda suele implicar explicar desde cero qué estaba haciendo. TrámitesFácil busca que pueda retomar el trámite desde ese mismo paso.
+
+## Solución desarrollada
+
+El equipo diseñó dos recorridos conectados. La persona puede iniciar o retomar el trámite y usar el botón SOS. El familiar recibe un aviso con el paso que requiere ayuda. También se contempló la opción de consultar a soporte humano.
+
+## Metodologías y tecnologías
+
+**Kano y MoSCoW.** Se analizaron las preferencias de 15 personas sobre 10 funciones y se contrastaron con el esfuerzo de implementación. El equipo organizó los requisitos en historias de usuario, un listado priorizado y un documento de producto (PRD).
+
+**Competencias aplicadas** · Investigación de usuarios, análisis de requerimientos y planificación de producto.
+
+## Resultados y aprendizajes
+
+El botón de ayuda y el chat con IA recibieron **14 valoraciones favorables sobre 15** cada uno. El equipo priorizó la asistencia humana para el producto mínimo viable (MVP). Así se podrían conocer las consultas más frecuentes antes de automatizar respuestas. Las maquetas estáticas y el PRD también muestran la evolución prevista con IA.
+
+## Materiales y documentación
+
+[Maquetas, priorización y requisitos en PDF](materiales/maquetas-y-requisitos.pdf) · [Encuesta y decisiones de alcance](evidencia.md)
+
+El extracto reúne las pantallas en las páginas 1 y 2, la priorización en las páginas 3 a 6 y los requisitos en las páginas 7 a 11.
 
 | Iniciar o retomar | Pedir ayuda | Avisar al familiar |
 | :--- | :--- | :--- |
 | ![Inicio de la aplicación](materiales/inicio.png) | ![Opciones de ayuda en el trámite](materiales/ayuda.png) | ![Notificación de ayuda](materiales/aviso.png) |
 
-[Ver la entrega de producto en PDF](materiales/maquetas-y-requisitos.pdf) · Maquetas en las páginas 1 y 2, priorización en las páginas 3 a 6 y requisitos en las páginas 7 a 11 del extracto.
-
-## Del problema a la primera versión
-
-Distinguimos dos recorridos. La persona mayor necesita iniciar o retomar un trámite, seguir instrucciones y pedir ayuda. El familiar necesita saber en qué paso intervenir cuando recibe el pedido.
-
-Usamos el modelo **Kano** para analizar las respuestas de 15 personas sobre 10 funciones. Después combinamos el valor percibido con el esfuerzo de implementación y la prioridad de cada requisito mediante **MoSCoW**. Organizamos el trabajo en un backlog, historias de usuario y un documento de requisitos de producto (PRD).
-
-## Una decisión de alcance
-
-Tanto el botón de ayuda como el chat con IA recibieron 14 valoraciones favorables sobre 15. La preferencia declarada por sí sola no resolvía qué desarrollar primero.
-
-El equipo propuso que el botón **SOS** ofreciera contactar a un familiar con el contexto del paso o hablar con una persona de soporte. Eso permitía empezar a entender las consultas frecuentes antes de automatizar respuestas. El chat con IA y la videollamada integrada quedaron para una etapa posterior.
-
-El PRD describe también cómo funcionaría la asistencia con IA. Esa especificación refleja la evolución prevista del producto. Para el primer lanzamiento se priorizó la asistencia humana.
-
-## Resultado y límites
-
-El resultado fue una definición de producto mínimo viable (MVP) con **pantallas estáticas**, requisitos y prioridades. La encuesta fue exploratoria. No hubo prototipo interactivo, lanzamiento ni mediciones de finalización o retención.
-
-[Ver las secciones, los datos de la encuesta y las decisiones de alcance](evidencia.md)
-
-**Participación personal.** Propuse la idea de TrámitesFácil, definí el problema y planteé las secciones de la aplicación.
-
 ---
 
-[Índice académico](../../README.md)
+[Índice académico](../../README.md) · [Perfil de Victoria](https://github.com/VictoriaIasillo)

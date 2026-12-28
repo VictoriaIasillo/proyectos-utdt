@@ -1,37 +1,29 @@
 # Estructuras de datos para consultas de movimientos
 
-TD III · Algoritmos y Estructuras de Datos · TP único · Trabajo en equipo
+Algoritmos y Estructuras de Datos · TP único · Trabajo en equipo
 
-La clase `Billetera` sirvió como contexto para un problema de estructuras de datos en C++. La consigna pedía cambiar la representación interna sin alterar la interfaz pública de la clase.
+## Contexto y objetivo
 
-## Decisiones y requisitos
+Una clase que registra movimientos necesita responder consultas de saldo e historial con costos previsibles. El ejercicio consistió en cambiar la organización de los datos y conservar la interfaz de consulta.
 
-El equipo usó mapas y vectores para registrar movimientos, consultar saldos por fecha y mantener frecuencias de destinatarios. La elección dependía de cuánto trabajo debía requerir cada consulta en el peor caso.
+## Solución desarrollada
 
-| Operación | Complejidad exigida |
-| :--- | :--- |
-| Consultar saldo actual | O(1) |
-| Recuperar saldo al cierre de un día | O(log D), con D días de actividad como máximo |
-| Listar k movimientos o destinatarios | O(k) |
+El equipo combinó mapas y vectores para registrar operaciones, consultar saldos por fecha y recuperar los movimientos más recientes.
 
-## Evidencia y alcance
+## Metodologías y tecnologías
 
-Las fuentes `billetera.h` y `billetera.cpp` contienen la implementación y las justificaciones. El proyecto incluye pruebas con CMake. La tabla recoge objetivos teóricos. No se conserva la especificación formal completa del invariante y no se midió una mejora de velocidad. El ejercicio se limitó al código de la clase, sin aplicación de pagos.
+**C++ y CMake.** Selección de estructuras de datos y análisis del costo de cada operación en el peor caso.
 
-## Fragmento de la entrega
+**Competencias aplicadas** · Diseño de interfaces de programación, modelado de datos y análisis de eficiencia.
 
-La consulta recorre el historial desde el movimiento más reciente y se detiene al reunir los últimos `k` movimientos o agotar el historial. Se omitieron los comentarios de línea.
+## Resultados y aprendizajes
 
-```cpp
-vector<Transaccion> Billetera::ultimas_transacciones(int k) const {
-  vector<Transaccion> ult_trans= {};
-  for(int i=0; i<k && i<_total_transacciones.size(); i++){
-    ult_trans.push_back(_total_transacciones[_total_transacciones.size()-1-i]);
-  }
-  return ult_trans;
-}
-```
+El diseño distingue las consultas de saldo actual de las que recorren un historial. Los objetivos de eficiencia son teóricos y se refieren a la clase de datos. La billetera virtual fue el contexto del ejercicio.
+
+## Materiales y documentación
+
+[Consultar los requisitos de eficiencia y el fragmento de código en C++](evidencia.md)
 
 ---
 
-[Índice académico](../../README.md)
+[Índice académico](../../README.md) · [Perfil de Victoria](https://github.com/VictoriaIasillo)

@@ -2,22 +2,30 @@
 
 Inferencia Estadística · TP 4 · Trabajo en equipo
 
-La demora entre pulsar reproducir y ver el contenido puede afectar la experiencia de uso. El equipo comparó una nueva versión con el comportamiento histórico para buscar evidencia de un aumento de esa espera.
+## Contexto y objetivo
 
-## Método
+Una nueva versión de un servicio de video podría aumentar la espera entre pulsar reproducir y ver el contenido. ¿Hay evidencia suficiente para investigar la demora?
 
-Estimamos la media y la varianza históricas. Aplicamos un contraste unilateral, revisamos la normalidad con Shapiro–Wilk y simulamos el procedimiento bajo la hipótesis de que el promedio no cambiaba.
+## Solución desarrollada
 
-## Resultados y decisión
+El equipo comparó la espera con su referencia histórica y simuló qué ocurriría si el tiempo medio se mantuviera estable.
 
-La presentación grupal registra un valor p de **0,0247419**, inferior al nivel de 0,05. En 10.000 simulaciones bajo la hipótesis nula, el procedimiento dio un **4,96 % de falsos positivos**, cercano al 5 % previsto.
+## Metodologías y tecnologías
 
-El contraste justifica investigar la demora. Para decidir sobre un lanzamiento también habría que valorar la magnitud del cambio en la unidad de tiempo del servicio y su efecto sobre el usuario. La evidencia disponible es la presentación, sin el script original.
+**Contraste unilateral y prueba de Shapiro–Wilk.** Estimación de media y varianza, revisión de normalidad y simulación de falsos positivos.
 
-## Evidencia de la entrega
+**Competencias aplicadas** · Análisis de rendimiento, inferencia estadística y evaluación de cambios de producto.
+
+## Resultados y aprendizajes
+
+El valor p de **0,0247419** quedó por debajo del umbral de 0,05. En 10.000 simulaciones sin cambio real, la tasa de falsas alarmas fue del **4,96 %**. Antes de decidir sobre el lanzamiento convendría medir también cuánto aumenta la espera para el usuario.
+
+## Materiales y documentación
+
+Región de rechazo del contraste en la presentación del equipo.
 
 ![Contraste de hipótesis sobre el tiempo de reproducción](materiales/contraste.png)
 
 ---
 
-[Índice académico](../../README.md)
+[Índice académico](../../README.md) · [Perfil de Victoria](https://github.com/VictoriaIasillo)

@@ -1,28 +1,31 @@
 # Campanas verdes
 
-TD I · Introducción a la Programación · TP 2 · Trabajo en equipo
+Introducción a la Programación · TP 2 · Trabajo en equipo
 
-Una persona quiere encontrar dónde dejar materiales reciclables cerca de su casa. El objetivo fue responder consultas por barrio y material, ordenar los puntos cercanos y exportar una selección.
+## Contexto y objetivo
 
-## Solución
+Una persona quiere saber dónde dejar materiales reciclables cerca de su casa. La búsqueda debe tener en cuenta el barrio, el material y la ubicación.
 
-El equipo modeló cada campana y la colección de puntos como clases de Python. A partir de registros CSV, el programa filtra opciones y usa la fórmula de Haversine para comparar distancias geográficas y elegir las tres más cercanas. El informe analiza el costo de las operaciones.
+## Solución desarrollada
 
-## Evidencia y reproducción
+El programa filtra los puntos de reciclaje, ordena las opciones por distancia y permite exportar una selección.
 
-En una copia de la variante local, con los módulos y siete CSV de prueba en la misma carpeta, se ejecutaron ambos archivos.
+## Metodologías y tecnologías
 
-```bash
-python3 campana_verde_test.py
-python3 dataset_test.py
-```
+**Python y CSV.** Programación orientada a objetos, distancia geográfica mediante la fórmula de Haversine y pruebas automatizadas.
 
-Pasaron 11 y 28 pruebas respectivamente. Las distancias son geográficas y no representan recorridos a pie. El alcance se reconstruyó a partir del informe y el código. Existen variantes de la implementación y no se pudo identificar la enviada al campus.
+**Competencias aplicadas** · Modelado de datos, búsqueda geográfica y validación de resultados.
 
-## Evidencia de la entrega
+## Resultados y aprendizajes
+
+La consulta devuelve los tres puntos más cercanos según distancia geográfica. Para estimar cuánto se camina hasta cada uno habría que considerar la red de calles.
+
+## Materiales y documentación
+
+[Consultar las pruebas de la versión local](evidencia.md)
 
 ![Consulta por barrio en la entrega de Campanas verdes](materiales/consulta.png)
 
 ---
 
-[Índice académico](../../README.md)
+[Índice académico](../../README.md) · [Perfil de Victoria](https://github.com/VictoriaIasillo)

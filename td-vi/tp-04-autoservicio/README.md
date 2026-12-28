@@ -1,36 +1,33 @@
 # Autoservicio de supermercado con IA
 
-TD VI · Inteligencia Artificial · TP 4 · Trabajo en equipo
+Inteligencia Artificial · TP 4 · Trabajo en equipo
 
-¿Podría una caja de autoservicio reconocer productos parecidos mientras se desplazan frente a una cámara? El proyecto evaluó detección y seguimiento en video como primer paso para estudiar la viabilidad del servicio.
+## Contexto y objetivo
 
-## Preparación y decisión de modelo
+En una caja de autoservicio, omitir un producto o confundir dos envases cambia el importe del ticket. El proyecto evaluó si una cámara podía identificar los artículos y seguirlos en movimiento.
 
-El equipo etiquetó **289 apariciones de productos en 103 imágenes**. Usamos 61 imágenes para entrenamiento, 22 para validación y 20 para prueba. Trabajamos con Python, Colab, Ultralytics y YOLO11n.
+## Solución desarrollada
 
-Se comparó el modelo sin adaptar con dos estrategias de entrenamiento. En validación, la extracción de características alcanzó 63,04 % de mAP@0,5 frente a 45,51 % del ajuste completo. Se eligió la primera estrategia para evaluar el conjunto de prueba.
+El equipo anotó 289 apariciones de productos en 103 imágenes y comparó un detector genérico con dos formas de adaptarlo al supermercado. Reservó 20 imágenes para evaluar la alternativa seleccionada.
 
-## Qué ocurrió en prueba
+## Metodologías y tecnologías
 
-| Indicador | Resultado |
-| :--- | ---: |
-| mAP@0,5 | 53,72 % |
-| Productos identificados con umbral de confianza 0,25 | 41 de 81 |
-| Precisión al umbral elegido | 46,6 % |
-| Sensibilidad al umbral elegido | 50,6 % |
+**Python, Google Colab, Ultralytics y YOLO11n.** Anotación de imágenes, extracción de características, ajuste completo del modelo y seguimiento en video.
 
-La mAP resume precisión a través de distintos umbrales de confianza bajo un criterio de solapamiento. Para una caja importa también qué pasa con el umbral elegido. En este ensayo quedaron **40 apariciones sin detectar**.
+**Competencias aplicadas** · Visión por computadora, diseño experimental y análisis de errores operativos.
 
-## Evidencia y límites
+## Resultados y aprendizajes
 
-El informe, el notebook y las pruebas de seguimiento en video documentan el experimento. El tamaño reducido de la muestra y las omisiones limitan su uso para un cobro autónomo. El equipo no implementó transacciones ni evaluó la facturación.
+La extracción de características logró **63,04 % de mAP@0,5** en validación frente al **45,51 %** del ajuste completo. En prueba, el modelo seleccionado detectó **41 de 81 productos** con el umbral elegido. Las omisiones indican que conviene revisar el ticket antes de automatizar el cobro.
 
-## Del reconocimiento al cobro
+## Materiales y documentación
+
+[Informe y ejemplos](materiales/informe.pdf) · [Notebook de autoservicio](materiales/autoservicio.ipynb) · [Métricas y alcance](evidencia.md)
+
+La figura del informe ilustra cómo una confusión entre productos puede afectar el ticket.
 
 ![Ejemplo de detección de productos en la prueba del autoservicio](materiales/deteccion.png)
 
-[Ver el informe del equipo y los ejemplos de detección](materiales/informe.pdf) · La figura 4 ilustra el riesgo de confundir productos al armar el ticket.
-
 ---
 
-[Índice académico](../../README.md)
+[Índice académico](../../README.md) · [Perfil de Victoria](https://github.com/VictoriaIasillo)

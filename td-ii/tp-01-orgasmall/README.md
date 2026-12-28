@@ -1,21 +1,31 @@
 # Microarquitectura OrgaSmall
 
-TD II · Sistemas de Computación · TP 1 · Trabajo en equipo
+Sistemas de Computación · TP 1 · Trabajo en equipo
 
-¿Cómo se transforma una instrucción de un programa en operaciones internas del procesador? La consigna pidió anticipar la ejecución de un programa, seguir la pila y ampliar el procesador didáctico OrgaSmall.
+## Contexto y objetivo
 
-## Método y solución
+¿Cómo se traduce una instrucción de un programa en cambios dentro de un procesador?
 
-El equipo usó Logisim, ensamblador y microcódigo. Registró el estado de los registros durante la ejecución y trabajó sobre las instrucciones `ADDINMEM` y `ADDE10S`. El objetivo de la ampliación era poder usarlas desde programas que procesan arreglos.
+## Solución desarrollada
 
-## Evidencia y límites
+El equipo siguió paso a paso la ejecución de un programa y amplió el procesador didáctico OrgaSmall para trabajar con operaciones sobre arreglos.
 
-El informe editable muestra las trazas de ejecución. Los archivos de los ejercicios 3 y 4 incluyen microcódigo, dos programas y sus memorias. El análisis parte de un procesador provisto por la materia. No se verificó una ejecución independiente de toda la entrega.
+## Metodologías y tecnologías
 
-## Evidencia de la entrega
+**Logisim, ensamblador y microcódigo.** Seguimiento de registros, memoria y pila de ejecución.
+
+**Competencias aplicadas** · Análisis de sistemas, diseño lógico y trazabilidad de instrucciones.
+
+## Resultados y aprendizajes
+
+El informe documenta el recorrido de los datos y el trabajo sobre las instrucciones `ADDINMEM` y `ADDE10S`. Las trazas permiten contrastar el comportamiento esperado con los cambios de estado del circuito.
+
+## Materiales y documentación
+
+Circuito del procesador en el informe de trabajo.
 
 ![Circuito del procesador en el informe de OrgaSmall](materiales/circuito.png)
 
 ---
 
-[Índice académico](../../README.md)
+[Índice académico](../../README.md) · [Perfil de Victoria](https://github.com/VictoriaIasillo)

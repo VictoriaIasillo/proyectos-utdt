@@ -1,21 +1,31 @@
 # Reconstrucción tomográfica
 
-Métodos II · Proyecto aplicado · Trabajo en equipo
+Métodos Computacionales II · Proyecto aplicado · Trabajo en equipo
 
-Reconstruir una imagen a partir de mediciones con ruido exige equilibrar el ajuste a los datos con la preservación de la estructura visual.
+## Contexto y objetivo
 
-## Decisiones técnicas
+Una imagen reconstruida a partir de mediciones con ruido puede perder detalles. El desafío fue reducir el ruido sin borrar la estructura de la imagen.
 
-El equipo formuló la reconstrucción como un sistema lineal y comparó soluciones por mínimos cuadrados con variantes regularizadas en Python. Aumentar la regularización puede amortiguar ruido, pero también borrar detalles relevantes.
+## Solución desarrollada
 
-## Resultado y alcance
+El equipo modeló las mediciones mediante un sistema lineal y comparó imágenes reconstruidas con distintos niveles de suavizado.
 
-En el ejercicio 10, el equipo eligió **λ = 30** como compromiso visual entre ruido y estructura. Los once notebooks y la presentación del proyecto documentan el proceso. La elección depende de las mediciones y del modelo de ese ejercicio. No se evaluó utilidad clínica.
+## Metodologías y tecnologías
 
-## Evidencia de la entrega
+**Python y notebooks.** Mínimos cuadrados, regularización y comparación visual y numérica de alternativas.
+
+**Competencias aplicadas** · Procesamiento de imágenes, modelado y selección de parámetros.
+
+## Resultados y aprendizajes
+
+En el ejercicio 10, **λ = 30** ofreció el mejor equilibrio observado entre ruido y conservación de bordes. La elección depende de las mediciones del ejercicio y no constituye una evaluación clínica.
+
+## Materiales y documentación
+
+Comparación de los valores de regularización en la presentación del equipo.
 
 ![Reconstrucción con regularización para λ = 30](materiales/regularizacion.png)
 
 ---
 
-[Índice académico](../../README.md)
+[Índice académico](../../README.md) · [Perfil de Victoria](https://github.com/VictoriaIasillo)

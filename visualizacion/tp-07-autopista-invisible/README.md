@@ -2,29 +2,29 @@
 
 Visualización · TP 7 · Trabajo en equipo
 
-¿Dónde se concentran los satélites y quiénes los operan? El trabajo convirtió una tabla técnica en un relato web que permite recorrer las órbitas y comparar su ocupación.
+## Contexto y objetivo
 
-## Diseño de la visualización
+¿Dónde se concentran los satélites y para qué se usan? El desafío fue hacer legible una base de miles de registros para personas sin experiencia en el tema.
 
-El equipo organizó datos de la base satelital de la Union of Concerned Scientists (UCS) en tablas CSV. La entrega en HTML, JavaScript y SVG acompaña el desplazamiento del lector con representaciones gráficas. Separar los recuentos de la presentación permite comprobar las cifras sin depender de la animación.
+## Solución desarrollada
 
-## Una concentración que se puede medir
+El equipo diseñó una historia interactiva que avanza al desplazarse por la página. Las vistas conectan la evolución de las órbitas con el tipo de uso y los operadores.
 
-| Órbita | Registros | Proporción aproximada |
-| :--- | ---: | ---: |
-| Baja (LEO) | 6.768 | 89,52 % |
-| Geoestacionaria (GEO) | 590 | 7,80 % |
-| Media (MEO) | 143 | 1,89 % |
-| Alta o elíptica, según la tabla | 59 | 0,78 % |
-| Total | 7.560 | 100 % |
+## Metodologías y tecnologías
 
-Casi nueve de cada diez registros se concentran en órbita baja. Esta distribución explica por qué una vista general necesita complementarse con detalles de las categorías menos frecuentes.
+**HTML, JavaScript, SVG y CSV.** Agrupación de datos de la Union of Concerned Scientists por órbita y diseño de gráficos vinculados al desplazamiento.
 
-## Evidencia y límites
+**Competencias aplicadas** · Comunicación de datos, narrativa visual y diseño de información.
 
-La tabla resume el archivo de distribución orbital utilizado por el equipo en la pieza web final. Los porcentajes se redondearon por separado. El conjunto es un corte histórico. No permite inferir la cantidad actual de satélites ni el riesgo de colisión a partir de esos recuentos.
+## Resultados y aprendizajes
 
-## Recorrido por la visualización
+La órbita baja concentraba **6.768 de los 7.560 satélites** del conjunto analizado, un **89,52 %**. La escala común de las vistas permite comparar esa concentración con las demás órbitas. Los valores corresponden al corte histórico del proyecto.
+
+## Materiales y documentación
+
+[Descargar la visualización desde GitHub](materiales/la-autopista-invisible.html) · [Distribución por órbita y fuente](evidencia.md)
+
+En GitHub, elegí **Download raw file**, abrí el HTML en un navegador y desplazate hacia abajo. La copia integra los dos recursos locales de la entrega. Las imágenes externas y las fuentes enlazadas requieren conexión.
 
 ![Portada de La autopista invisible](materiales/portada.png)
 
@@ -32,8 +32,6 @@ La tabla resume el archivo de distribución orbital utilizado por el equipo en l
 | :--- | :--- |
 | ![Vista orbital en 2013](materiales/orbita.png) | ![Visualización de los destinos](materiales/usos.png) |
 
-Capturas de la pieza interactiva original.
-
 ---
 
-[Índice académico](../../README.md)
+[Índice académico](../../README.md) · [Perfil de Victoria](https://github.com/VictoriaIasillo)

@@ -24,8 +24,8 @@ El ejercicio 3 del informe final resume 15 respuestas, principalmente de persona
 
 El equipo priorizó desbloquear el trámite en curso. Guardar documentos ganaba valor cuando alguien volvía por un segundo trámite. Los recordatorios y el archivo quedaron fuera del alcance inicial descrito en el ejercicio 2. Los recuentos agregados permiten comparar preferencias, sin reconstruir categorías individuales de Kano.
 
-## Qué mediría en una próxima prueba
+## Criterios para una próxima prueba
 
-Propondría observar si una persona puede retomar la carga después de pedir asistencia y si el familiar identifica el paso correcto sin pedir explicaciones adicionales. Son criterios de evaluación futuros.
+Una prueba de uso podría evaluar si una persona puede retomar la carga después de pedir asistencia y si el familiar identifica el paso correcto sin pedir explicaciones adicionales. Son criterios de evaluación futuros.
 
 [Volver al caso](README.md) · [Índice académico](../../README.md)

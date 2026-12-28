@@ -38,4 +38,14 @@ make -B
 
 Elegir la instancia 28 (`real1100x310`). Seleccionar 1 y luego 1 para H1. Guardar el resultado con un nombre nuevo. En el menú principal, seleccionar 2, luego 1 como heurística inicial y 2 para Swap. Guardar con otro nombre y salir con 0. Comparar el costo y la cantidad de vendedores sin asignar antes y después. La variante aleatoria puede producir valores distintos entre corridas.
 
+## Cómo comparamos las alternativas
+
+Modelamos el problema como una **asignación generalizada con restricciones de capacidad**. Usamos C++17 y Make para construir un simulador y comparar instancias de referencia con el escenario de ThunderPack.
+
+- **H1** recorre vendedores y elige para cada uno el depósito factible de menor costo. **H2** recorre depósitos y considera cuántas alternativas tiene cada vendedor.
+- **Swap** intercambia dos asignaciones. **Relocate** mueve un vendedor a otro depósito. Ambos respetan las capacidades.
+- **GRASP** explora distintas soluciones iniciales con un componente aleatorio y luego las mejora mediante búsqueda local.
+
+En escenarios con capacidad más ajustada, la cobertura puede cambiar el orden de preferencia de las alternativas. El mejor costo observado no garantiza un óptimo global.
+
 [Volver al caso](README.md) · [Índice académico](../../README.md)
