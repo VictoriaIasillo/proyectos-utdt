@@ -22,7 +22,9 @@ El prototipo ofrece dos formas de recuperar el mismo hallazgo, por imagen o por 
 
 ## Materiales y documentación
 
-Pantallas del prototipo de la feria.
+[**Ver la presentación de Puro Diseño (PDF, 17 páginas)**](materiales/presentacion.pdf)
+
+La presentación recorre la investigación de usuarios, el árbol de navegación y el diseño de la interfaz. Las pantallas del prototipo que se muestran a continuación corresponden a las páginas 16 y 17.
 
 | Inicio | Recorrido |
 | :--- | :--- |
