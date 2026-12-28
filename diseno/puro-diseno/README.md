@@ -37,7 +37,13 @@ La pantalla de inicio concentra las entradas y la agenda del día. *Mi espacio* 
 
 ## Kit de diseño
 
+### Moodboard
+
+![Moodboard de Puro Diseño con recortes editoriales, fotografías de objetos, tipografía Poppins y referencias de interfaz en blanco, negro y rosa](materiales/moodboard.png)
+
 La identidad visual toma como referencia las publicaciones editoriales de diseño. El blanco y el negro dejan protagonismo a las fotografías. El rosa señala la sección activa y destaca acciones como avanzar al paso siguiente.
+
+### Componentes y tipografía
 
 | Navegación y acciones | Tarjetas y categorías |
 | :--- | :--- |
