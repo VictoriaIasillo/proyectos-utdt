@@ -22,9 +22,15 @@ La alternativa de nueve variables logró el mayor F1 macro de esta comparación.
 
 ## Resultado externo y aprendizaje
 
-Terminamos en el **puesto 23** según recuerdo. Interpretamos el desempeño como una señal de posible sobreajuste. Para comprobarlo haría falta contrastar resultados comparables fuera de la muestra. La posición por sí sola no identifica la causa.
+El equipo consideró el posible sobreajuste como una hipótesis. Para evaluarla habría que comparar la validación local con el desempeño en datos externos bajo la misma métrica.
 
 Los dos notebooks de exploración y modelado y la tabla de experimentos respaldan los valores de validación. No se conserva un puntaje verificable del envío de Kaggle. Para repetir el análisis con los datos de la competencia, ejecutar primero la exploración y luego el notebook de modelos, manteniendo las mismas particiones.
+
+## Qué variables influyeron en las predicciones
+
+El gráfico del notebook muestra cómo se reparte la importancia de las variables entre los géneros tras la selección de atributos. La importancia describe el comportamiento del modelo.
+
+![Importancia de atributos por género según SHAP](materiales/variables.png)
 
 ---
 

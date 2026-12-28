@@ -12,6 +12,10 @@ El equipo partió de la interpolación lineal entre dos puntos. Al repetir la in
 
 El código de entrega, los gráficos y la presentación documentan cómo los puntos de control influyen en el recorrido. Esta etapa se concentró en representar trayectorias. El [segundo trabajo](../tp-02-trayectorias/README.md) agregó restricciones de distancia a obstáculos y optimización.
 
+## Evidencia de la entrega
+
+![Análisis de continuidad de las curvas de Bézier](materiales/continuidad.png)
+
 ---
 
 [Índice académico](../../README.md)

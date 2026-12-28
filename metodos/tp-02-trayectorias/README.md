@@ -20,6 +20,10 @@ Representamos recorridos con curvas de Bézier. Usamos mínimos cuadrados, regul
 
 La alternativa manual cumplió el margen buscado en este ejemplo. El equipo no demostró que minimizara el costo. Para comparar ambos enfoques, el notebook de entrega permite revisar primero los experimentos del ejercicio 13 y después la propuesta del apartado E. Las distancias corresponden al escenario simulado.
 
+## Comparación de recorridos
+
+![Trayectorias evaluadas en la presentación de la entrega](materiales/comparacion.png)
+
 ---
 
 [Índice académico](../../README.md)

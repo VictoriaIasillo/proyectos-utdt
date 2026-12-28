@@ -8,6 +8,9 @@ Síntesis del cuadro 3 del informe grupal. La columna de costo representa el obj
 | :--- | ---: | ---: |
 | H1 | 788 | 0 |
 | H2 | 1.770 | 0 |
+| Greedy aleatorizado, k = 77 | 5.867 | 0 |
+| Greedy aleatorizado, k = 155 | 8.853 | 0 |
+| Greedy aleatorizado, k = 310 | 10.514 | 0 |
 | **H1 + Swap** | **730** | **0** |
 | H2 + Swap | 1.251 | 0 |
 | H1 + Relocate | 788 | 0 |

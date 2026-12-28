@@ -12,6 +12,10 @@ El equipo trabajó en C sobre un proyecto base con Makefile. Las estructuras enl
 
 La entrega contiene `utils.c`, `main.c`, un diccionario y una reflexión sobre la revisión de sugerencias de IA. El código documenta altas, bajas, consultas, predicción y liberación de memoria. No se verificó de forma independiente la ejecución de todas las pruebas. El alcance es la búsqueda por prefijo, sin aprendizaje del comportamiento del usuario.
 
+## Evidencia de la entrega
+
+![Reflexión sobre la revisión de sugerencias de IA en el desarrollo del teclado](materiales/reflexion.png)
+
 ---
 
 [Índice académico](../../README.md)

@@ -4,9 +4,13 @@ Diseño Interactivo · Proyecto de futuros · Trabajo en equipo
 
 **Buenos Aires, 2040.** Una persona recibe un paraguas antes de que llueva. Más tarde pide copas para una cena, pero el primer objeto sigue en la cápsula de entrega. ¿Cómo debería avisarle el sistema que tiene que retirar el paraguas antes de recibir el pedido siguiente?
 
-## Mi aporte
+| [Prototipo inicial · HTML](materiales/inicial.html) | [Prototipo final · HTML](materiales/final.html) |
+| :--- | :--- |
+| ![Acceso al servicio en el primer prototipo](materiales/inicial.png) | ![Catálogo de objetos en el prototipo final](materiales/final.png) |
 
-Propuse la idea general, el problema y las secciones de LOGI. Me inspiré en el [trabajo de logística de primera milla](../../td-v/tp-02-primera-milla/README.md) para explorar qué cambiaría si una red de almacenamiento y distribución llegara hasta el interior de las viviendas.
+[Leer el informe completo del proyecto](materiales/informe.pdf) · Investigación, escenarios, pruebas e iteraciones.
+
+Para probar cada versión, abrí el enlace HTML, descargá el archivo con **Download raw file** y abrilo en el navegador. Las copias de demostración funcionan sin conexión. En la versión final, el escaneo usa la simulación del prototipo y no solicita acceso a la cámara. En esa versión también se omitió el efecto sonoro de rotura.
 
 ## De la investigación al prototipo
 
@@ -25,6 +29,8 @@ El caso muestra por qué una interfaz de logística necesita comunicar el **esta
 El informe y las dos versiones del prototipo documentan la iteración. El escenario es especulativo. Las observaciones son cualitativas y no se midió una tasa de éxito posterior ni la viabilidad operativa de la red.
 
 [Comparar las tareas, los obstáculos y las decisiones de diseño](evidencia.md)
+
+**Participación personal.** Propuse la idea general, el problema y las secciones de LOGI. El punto de partida fue el proyecto de [logística de primera milla](../../td-v/tp-02-primera-milla/README.md). Quise explorar cómo cambiaría la experiencia si la red de distribución llegara al interior de las viviendas.
 
 ---
 

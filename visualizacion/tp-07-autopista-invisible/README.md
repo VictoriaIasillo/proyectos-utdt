@@ -24,6 +24,16 @@ Casi nueve de cada diez registros se concentran en órbita baja. Esta distribuci
 
 La tabla resume el archivo de distribución orbital utilizado por el equipo en la pieza web final. Los porcentajes se redondearon por separado. El conjunto es un corte histórico. No permite inferir la cantidad actual de satélites ni el riesgo de colisión a partir de esos recuentos.
 
+## Recorrido por la visualización
+
+![Portada de La autopista invisible](materiales/portada.png)
+
+| Evolución temporal | Usos y destinos |
+| :--- | :--- |
+| ![Vista orbital en 2013](materiales/orbita.png) | ![Visualización de los destinos](materiales/usos.png) |
+
+Capturas de la pieza interactiva original.
+
 ---
 
 [Índice académico](../../README.md)

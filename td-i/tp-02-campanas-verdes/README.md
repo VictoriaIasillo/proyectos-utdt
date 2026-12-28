@@ -19,6 +19,10 @@ python3 dataset_test.py
 
 Pasaron 11 y 28 pruebas respectivamente. Las distancias son geográficas y no representan recorridos a pie. El alcance se reconstruyó a partir del informe y el código. Existen variantes de la implementación y no se pudo identificar la enviada al campus.
 
+## Evidencia de la entrega
+
+![Consulta por barrio en la entrega de Campanas verdes](materiales/consulta.png)
+
 ---
 
 [Índice académico](../../README.md)

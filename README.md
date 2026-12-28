@@ -2,7 +2,7 @@
 
 **Victoria Iasillo** · Licenciatura en Tecnología Digital · Universidad Torcuato Di Tella
 
-Este índice reúne 12 trabajos prácticos de Tecnología Digital y 10 proyectos de otras materias. Los resultados de los trabajos grupales corresponden al equipo. En cada caso distingo mis aportes cuando están documentados.
+Este índice reúne 12 trabajos prácticos de Tecnología Digital y 10 proyectos de otras materias. Los proyectos combinan investigación de usuarios, análisis de datos y diseño de soluciones. Cada ficha explica qué problema se abordó, cómo se compararon las alternativas y qué se pudo comprobar. Los resultados de los trabajos grupales corresponden al equipo.
 
 ## Cuatro casos para empezar
 
@@ -10,6 +10,11 @@ Este índice reúne 12 trabajos prácticos de Tecnología Digital y 10 proyectos
 2. **[Logística de primera milla](td-v/tp-02-primera-milla/README.md)** · Una recomendación operativa basada en capacidad, distancia y tiempo de cálculo.
 3. **[Predicción de abandono de clientes](td-vi/tp-01-abandono/README.md)** · Cómo cambia el alcance de una campaña al elegir otro modelo.
 4. **[LOGI](diseno-interactivo/logi/README.md)** · Lo que una prueba de uso reveló sobre el diseño de un servicio futuro.
+
+| Producto y experiencia de uso | Análisis y optimización |
+| :--- | :--- |
+| [![Prototipo final de LOGI](diseno-interactivo/logi/materiales/final.png)](diseno-interactivo/logi/README.md) | [![Tasa de abandono según la antigüedad](td-vi/tp-01-abandono/materiales/antiguedad.png)](td-vi/tp-01-abandono/README.md) |
+| [LOGI · Del prototipo inicial al catálogo interactivo](diseno-interactivo/logi/README.md) | [Abandono de clientes · Del análisis exploratorio a la campaña](td-vi/tp-01-abandono/README.md) |
 
 ## Para seguir explorando
 
@@ -53,6 +58,6 @@ Este índice reúne 12 trabajos prácticos de Tecnología Digital y 10 proyectos
 
 ## Cómo leer los casos
 
-Las fichas distinguen requisitos, soluciones y resultados. Incluyen síntesis de informes, comparaciones y ejemplos seleccionados. Las métricas se refieren al conjunto de datos o al escenario de cada práctica. Las fichas de TD I reconstruyen el objetivo a partir del código, las pruebas y los informes.
+Las fichas distinguen requisitos, soluciones y resultados. Incluyen capturas de las entregas, gráficos, fragmentos de código y documentos seleccionados. Las copias públicas omiten datos personales, enlaces privados y registros individuales. Las métricas se refieren al conjunto de datos o al escenario de cada práctica. Las fichas de TD I reconstruyen el objetivo a partir del código, las pruebas y los informes.
 
 [Perfil de Victoria](https://github.com/VictoriaIasillo) · [Proyecto personal · Obsedian Desktop](https://github.com/VictoriaIasillo/obsedian-desktop)

@@ -14,6 +14,10 @@ La presentación grupal registra un valor p de **0,0247419**, inferior al nivel 
 
 El contraste justifica investigar la demora. Para decidir sobre un lanzamiento también habría que valorar la magnitud del cambio en la unidad de tiempo del servicio y su efecto sobre el usuario. La evidencia disponible es la presentación, sin el script original.
 
+## Evidencia de la entrega
+
+![Contraste de hipótesis sobre el tiempo de reproducción](materiales/contraste.png)
+
 ---
 
 [Índice académico](../../README.md)

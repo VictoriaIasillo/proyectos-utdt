@@ -12,6 +12,10 @@ El equipo formuló la reconstrucción como un sistema lineal y comparó solucion
 
 En el ejercicio 10, el equipo eligió **λ = 30** como compromiso visual entre ruido y estructura. Los once notebooks y la presentación del proyecto documentan el proceso. La elección depende de las mediciones y del modelo de ese ejercicio. No se evaluó utilidad clínica.
 
+## Evidencia de la entrega
+
+![Reconstrucción con regularización para λ = 30](materiales/regularizacion.png)
+
 ---
 
 [Índice académico](../../README.md)

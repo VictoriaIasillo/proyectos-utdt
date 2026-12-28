@@ -25,6 +25,12 @@ La mAP resume precisión a través de distintos umbrales de confianza bajo un cr
 
 El informe, el notebook y las pruebas de seguimiento en video documentan el experimento. El tamaño reducido de la muestra y las omisiones limitan su uso para un cobro autónomo. El equipo no implementó transacciones ni evaluó la facturación.
 
+## Del reconocimiento al cobro
+
+![Ejemplo de detección de productos en la prueba del autoservicio](materiales/deteccion.png)
+
+[Ver el informe del equipo y los ejemplos de detección](materiales/informe.pdf) · La figura 4 ilustra el riesgo de confundir productos al armar el ticket.
+
 ---
 
 [Índice académico](../../README.md)

@@ -27,6 +27,6 @@ Los cambios son diferencias de recuentos. Para saber exactamente qué personas c
 
 ## Reproducción en el entorno original
 
-La entrega utiliza Jupyter con pandas, NumPy, Matplotlib, seaborn y scikit-learn. Con acceso al material de la cursada, colocar `telco.csv` junto a `tp.ipynb`, reiniciar el kernel y ejecutar las celdas en orden. La selección de variables usa particiones estratificadas con semilla 42. Las dos matrices impresas permiten comprobar los cálculos sin exponer registros individuales.
+La entrega utiliza Jupyter con pandas, NumPy, Matplotlib, seaborn y scikit-learn. Con acceso al material de la cursada, colocar `telco.csv` junto al [notebook de entrega](materiales/abandono.ipynb), reiniciar el kernel y ejecutar las celdas en orden. La selección de variables usa particiones estratificadas con semilla 42. Las dos matrices impresas permiten comprobar los cálculos sin exponer registros individuales.
 
 [Volver al caso](README.md) · [Índice académico](../../README.md)

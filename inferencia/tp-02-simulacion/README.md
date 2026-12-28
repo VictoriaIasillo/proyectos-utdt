@@ -12,6 +12,10 @@ El equipo calculó esperanza y varianza, construyó histogramas y comparó resul
 
 Las presentaciones de la defensa documentan los cálculos y las simulaciones. Los valores 9 y 27 son referencias teóricas para interpretar las muestras. Una simulación finita puede diferir de ambos.
 
+## Evidencia de la entrega
+
+![Histogramas de las simulaciones de la presentación](materiales/histogramas.png)
+
 ---
 
 [Índice académico](../../README.md)

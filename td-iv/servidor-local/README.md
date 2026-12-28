@@ -29,6 +29,12 @@ Vistas reproducidas a partir de la interfaz de la versión B, con el campo de ac
 
 ![Aviso de bloqueo al agotar los intentos](capturas/bloqueo.png)
 
+## El caso de un JPEG mediano
+
+En la prueba con un JPEG mediano, el tamaño pasó de 188.654 a 186.137 bytes y el tiempo medido aumentó de 0,0548 a 0,1180 segundos. Para ese archivo, la reducción del volumen transferido no compensó el tiempo de procesamiento.
+
+![Comparación de las transferencias de JPEG y PDF con y sin compresión en el informe](materiales/compresion.png)
+
 ---
 
 [Índice académico](../../README.md)
