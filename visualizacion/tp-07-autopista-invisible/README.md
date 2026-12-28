@@ -26,12 +26,6 @@ La órbita baja concentraba **6.768 de los 7.560 satélites** del conjunto anali
 
 En GitHub, elegí **Download raw file**, abrí el HTML en un navegador y desplazate hacia abajo. La copia integra los dos recursos locales de la entrega. Las imágenes externas y las fuentes enlazadas requieren conexión.
 
-![Portada de La autopista invisible](materiales/portada.png)
-
-| Evolución temporal | Usos y destinos |
-| :--- | :--- |
-| ![Vista orbital en 2013](materiales/orbita.png) | ![Visualización de los destinos](materiales/usos.png) |
-
 ---
 
 [Índice académico](../../README.md) · [Perfil de Victoria](https://github.com/VictoriaIasillo)
