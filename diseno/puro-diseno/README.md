@@ -14,9 +14,7 @@ La propuesta consiste en una aplicación que integra el reconocimiento visual de
 
 [![Reproducir el video de Puro Diseño](materiales/portada-video.png)](https://cdn.jsdelivr.net/gh/VictoriaIasillo/proyectos-utdt@443bc7b/diseno/puro-diseno/materiales/puro-diseno.mp4)
 
-[**▶ Ver el video completo (1 min 57 s)**](https://cdn.jsdelivr.net/gh/VictoriaIasillo/proyectos-utdt@443bc7b/diseno/puro-diseno/materiales/puro-diseno.mp4) · [Descargar MP4](https://raw.githubusercontent.com/VictoriaIasillo/proyectos-utdt/main/diseno/puro-diseno/materiales/puro-diseno.mp4) · [Ver presentación en PDF (17 páginas)](materiales/presentacion.pdf)
-
-![Pantallas del prototipo con el mapa de stands, la cámara y el catálogo por categorías](materiales/recorrido.png)
+[**▶ Ver el video completo (1 min 57 s)**](https://cdn.jsdelivr.net/gh/VictoriaIasillo/proyectos-utdt@443bc7b/diseno/puro-diseno/materiales/puro-diseno.mp4) · [Descargar MP4](https://raw.githubusercontent.com/VictoriaIasillo/proyectos-utdt/main/diseno/puro-diseno/materiales/puro-diseno.mp4)
 
 ## Contexto y objetivo
 
