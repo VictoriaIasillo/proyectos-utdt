@@ -17,11 +17,11 @@
 
 ## Para seguir explorando
 
-- [La autopista invisible](visualizacion/tp-07-autopista-invisible/README.md) · Comunicar la distribución de los satélites con una historia interactiva.
-- [Servidor local de archivos](td-iv/servidor-local/README.md) · Evaluar cuándo la compresión acelera una transferencia.
-- [Predicción de géneros musicales](td-vi/tp-02-generos/README.md) · Elegir un modelo según el tipo de recomendación.
-- [Optimización de trayectorias](metodos/tp-02-trayectorias/README.md) · Diseñar un recorrido que mantenga distancia de los obstáculos.
-- [Autoservicio de supermercado con IA](td-vi/tp-04-autoservicio/README.md) · Analizar qué errores de reconocimiento afectarían el ticket.
+- [La autopista invisible](visualizacion/tp-07-autopista-invisible/README.md) — Comunicación y visualización de datos.
+- [Puro Diseño](diseno/puro-diseno/README.md) — Diseño de producto y experiencia de usuario.
+- [Servidor local de archivos](td-iv/servidor-local/README.md) — Redes y experiencia de uso.
+- [Predicción de géneros musicales](td-vi/tp-02-generos/README.md) — Clasificación y recomendación.
+- [Autoservicio de supermercado con IA](td-vi/tp-04-autoservicio/README.md) — Visión por computadora.
 
 ## Recorrido completo por materia
 

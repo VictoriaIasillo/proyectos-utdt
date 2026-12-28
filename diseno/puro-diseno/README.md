@@ -2,23 +2,36 @@
 
 Diseño · Investigación y prototipado · Individual · Figma
 
-**¿Cómo volver a encontrar ese sillón rojo si ya no recordás en qué stand lo viste?** El prototipo para la feria Puro Diseño conecta la cámara del teléfono con el catálogo de productos y el mapa del predio. La idea es que cada visitante pueda guardar lo que le interesa y seguir recorriendo la feria.
+Puro Diseño es una feria que reúne a diseñadores, emprendedores y marcas del sector del diseño en La Rural, Buenos Aires.
+
+En el marco de un proyecto académico individual, investigué los hábitos y necesidades de sus visitantes para diseñar una solución digital que acompañara su experiencia antes, durante y después del evento.
+
+La propuesta consiste en una aplicación que integra el reconocimiento visual de productos, un catálogo digital, un mapa interactivo y un espacio personal de inspiración, permitiendo recuperar y organizar los descubrimientos realizados durante la visita.
+
+**Alcance del prototipo.** El diseño se realizó en Figma. El reconocimiento visual es una funcionalidad simulada que muestra cómo se pasaría de una fotografía a una ficha del catálogo.
+
+## Video de presentación
+
+[![Reproducir el video de Puro Diseño](materiales/portada-video.png)](https://cdn.jsdelivr.net/gh/VictoriaIasillo/proyectos-utdt@443bc7b/diseno/puro-diseno/materiales/puro-diseno.mp4)
+
+[**▶ Ver el video completo (1 min 57 s)**](https://cdn.jsdelivr.net/gh/VictoriaIasillo/proyectos-utdt@443bc7b/diseno/puro-diseno/materiales/puro-diseno.mp4) · [Descargar MP4](https://raw.githubusercontent.com/VictoriaIasillo/proyectos-utdt/main/diseno/puro-diseno/materiales/puro-diseno.mp4) · [Ver presentación en PDF (17 páginas)](materiales/presentacion.pdf)
 
 ![Pantallas del prototipo con el mapa de stands, la cámara y el catálogo por categorías](materiales/recorrido.png)
 
 ## Contexto y objetivo
 
-En La Rural, la feria reúne a diseñadores y emprendedores que buscan visibilidad, compradores que investigan tendencias y visitantes que quieren llevarse ideas. El proyecto se centró en este último grupo.
+La investigación distinguió tres perfiles según su motivación principal. Quienes exponen buscan visibilidad, los compradores profesionales investigan tendencias y el público general busca inspiración. El proyecto se centró en este último grupo.
 
 En los comentarios de los visitantes aparecía una tensión. Preferían recorrer la feria sin planificar y disfrutaban de los descubrimientos espontáneos, pero después les costaba recordar lo que habían visto. **Guardar una referencia para más adelante** era más importante que comprar en el momento.
 
 ## Solución desarrollada
 
-El recorrido del sillón rojo muestra cómo se conectan las pantallas del prototipo.
+El recorrido sigue a una visitante que descubre un sillón rojo y quiere recordarlo más tarde.
 
-1. **Durante la visita**, la persona toma una foto o elige una de su galería. La interfaz simula la búsqueda del objeto en el catálogo.
-2. **Para volver al stand**, abre la ficha del sillón y consulta su ubicación en el mapa. También puede guardar el producto y seguir recorriendo la feria.
-3. **Después de la visita**, encuentra el sillón en *Mi espacio*, lo agrega a un tablero de inspiración o lo combina con otros objetos sobre una foto de su casa.
+1. **Antes de la visita**, consulta su entrada y marca las actividades que le interesan.
+2. **Durante la visita**, toma una foto o elige una de su galería para buscar el sillón en el catálogo.
+3. **Para volver al stand**, abre la ficha del sillón y consulta su ubicación en el mapa. También puede guardar el producto y seguir recorriendo la feria.
+4. **Después de la visita**, encuentra el sillón en *Mi espacio*, lo agrega a un tablero de inspiración o lo combina con otros objetos sobre una foto de su casa.
 
 La pantalla de inicio concentra las entradas y la agenda del día. *Mi espacio* reúne los productos, tableros y composiciones que siguen siendo útiles después del evento.
 
